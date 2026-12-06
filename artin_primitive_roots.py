@@ -52,9 +52,6 @@ def main(limit):
             if is_primitive(p, a):
                 count+=1
         print("a: ",  a, " percentage: ", (count/len(primes)), count,"/",len(primes))
-# print("100")
-# main(100)
-# print("1000")
-# main(1000)
-print("100000000000")
-main(100000000000)
+
+if __name__ == "__main__":
+    main(1_000_000)

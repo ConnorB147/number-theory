@@ -22,16 +22,16 @@ def count_points(p, k, m):
 primes = list(sp.primerange(2, 10000))
 
 # Count points for both curves
-# counts1 = [count_points(p, 0, 1) for p in primes]   # y^2 = x^3 + 1
+counts1 = [count_points(p, 0, 1) for p in primes]   # y^2 = x^3 + 1
 counts2 = [count_points(p, -1, 0) for p in primes]  # y^2 = x^3 - x
 
 # Plot results
 plt.figure(figsize=(10,6))
-# plt.scatter(primes, counts1, color='blue', s=8, label=r'$y^2 = x^3 + 1$')
+plt.scatter(primes, counts1, color='blue', s=8, label=r'$y^2 = x^3 + 1$')
 plt.scatter(primes, counts2, color='red', s=8, label=r'$y^2 = x^3 - x$')
 plt.xlabel("Prime p")
 plt.ylabel("Number of points mod p")
-plt.title("Number of $\mathbb{Z}/p\mathbb{Z}$-points on two elliptic curves")
+plt.title(r"Number of $\mathbb{Z}/p\mathbb{Z}$-points on two elliptic curves")
 plt.legend()
 plt.grid(True, alpha=0.3)
 plt.show()
